@@ -5,6 +5,7 @@ import org.springframework.hateoas.CollectionModel;
 import org.springframework.hateoas.EntityModel;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -21,6 +22,7 @@ import io.swagger.v3.oas.annotations.tags.Tag;
 @RestController 
 @RequestMapping ("api/v1/detalles")
 @Tag(name = "Detalles", description = "Gestión de detalles de las boletas del club náutico")
+@CrossOrigin(origins = "https://club-nautico-valdivia.vercel.app")
 public class DetalleController {
 
     @Autowired 

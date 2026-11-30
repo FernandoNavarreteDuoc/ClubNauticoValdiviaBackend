@@ -5,6 +5,7 @@ import org.springframework.hateoas.CollectionModel;
 import org.springframework.hateoas.EntityModel;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -26,6 +27,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 @RestController 
 @RequestMapping ("api/v1/roles")
 @Tag(name = "Roles", description = "Gestión de roles del club náutico")
+@CrossOrigin(origins = "https://club-nautico-valdivia.vercel.app")
 public class RolController {
 
     @Autowired 
